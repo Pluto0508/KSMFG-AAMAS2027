@@ -8,7 +8,7 @@ Official repository for **Learning Public Policy under *k*-Period Commitment in 
 
 **How can policymakers balance periodic policy commitments with dynamic adaptation?**
 
-We introduce the *k*-Period Commitment Stackelberg Mean Field Game (KSMFG), which incorporates periodic policy commitments into Stackelberg mean field games while allowing the leader to adapt its actions within each commitment stage.
+We introduce the ***k*-Period Commitment Stackelberg Mean Field Game (KSMFG)**, which incorporates periodic policy commitments into Stackelberg mean field games while allowing the leader to adapt its actions within each commitment stage.
 
 To solve KSMFGs, we propose **Predictive Response-Aware Learning (PRAL)**, which incorporates predicted mean-field responses into leader policy optimization.
 
